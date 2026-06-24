@@ -16,6 +16,13 @@ This project analyzes hospital patient readmissions using Python, SQL, and Power
 - Pandas
 - NumPy
 - Excel
+  
+## Skills Demonstrated
+- Data Cleaning
+- Healthcare Analytics
+- Power BI Dashboard Development
+- Data Visualization
+- Business Insights Generation
 
 ## Files
 - patient_readmission_data.csv : Dataset
@@ -23,10 +30,10 @@ This project analyzes hospital patient readmissions using Python, SQL, and Power
 - dashboard.pbix : Power BI dashboard
 
 ## Key Insights
-- Readmission trends across departments
-- Patient risk analysis
-- Hospital performance metrics
-
+- Patients with longer hospital stays showed higher readmission rates.
+- Readmissions varied across hospitals.
+- Monthly admission trends revealed seasonal fluctuations.
+- Certain diagnoses contributed disproportionately to readmissions.
 ## Author
 Khushi Singh
 B.Tech Information Technology
